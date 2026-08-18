@@ -10,7 +10,6 @@
 
 ## Tire force laws
 - **Pacejka, H.B.** — *Tire and Vehicle Dynamics*, 3rd ed., Butterworth-Heinemann 2012 — brush/Fiala derivation (§3.2.1) and turn slip (§3.2.4).
-- **Freudenstein, S.** — *Luftreifen bei Schräg- und Kurvenlauf*, Deutsche Kraftfahrtforschung No. 152, 1961 — peak aligning moment at zero wheel speed.
 - **Patterson, V., Thornton, S.M. & Gerdes, J.C.** — *Tire Modeling to Enable MPC of Automated Vehicles From Standstill to the Limits of Handling*, AVEC'18 — affine brush model with saturated denominator.
 
 ## Low-speed control approaches
