@@ -34,4 +34,4 @@ the C_Σ and C_Δ columns.
 
 ## References
 
-Not included in this repo. See individual documents for full citations.
+Included as citations in this repo. See individual documents for full citations.
