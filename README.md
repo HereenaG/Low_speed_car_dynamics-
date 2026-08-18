@@ -1,6 +1,6 @@
 # Low-Speed Ground Vehicle Dynamics for NSAID
 
-Extending the NSAID and AVTC algorithms to operate through and below
+Extending the NSAID algorithms to operate through and below
 zero longitudinal velocity. Advisor: Prof. Louis Whitcomb, DSCL.
 
 ## Problem
