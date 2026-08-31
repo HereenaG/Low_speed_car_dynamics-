@@ -3,7 +3,7 @@
 Extending the NSAID algorithms to operate through and below
 zero longitudinal velocity. Advisor: Prof. Louis Whitcomb, DSCL.
 
-**Start with `Reference Derivations of the model.pdf`** — main document, this document contains the two main models used in the industry and derives them.
+**Start with `Reference Derivations of the model.pdf`** which is main document, this document contains the two main models used in the industry and derives them.
 `Lowspeed Models and methods.pdf` is the supporting reading list which has few methods that we could apply, but they do not solve the immediate issue.
 
 ## Problem
